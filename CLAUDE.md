@@ -2,4 +2,4 @@
 
 @AGENTS.md
 
-See [AGENTS.md](AGENTS.md) for all project, tutoring, weak-area, grammar-roadmap, build, and Beads instructions.
+See [AGENTS.md](AGENTS.md) for all project, tutoring, weak-area, grammar-roadmap, and build instructions.

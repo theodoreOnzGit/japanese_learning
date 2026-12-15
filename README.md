@@ -47,36 +47,6 @@ git config --global core.editor nano   # or: vim, code --wait, nvim
 | `Updates were rejected... fetch first` on push | Remote has commits you don't — `git pull --rebase` then `git push` |
 | A pager (`git log`, `git diff`) won't exit | Press `q` |
 | `index.lock` exists | A previous git process died; `rm .git/index.lock` |
-| `error: unrecognized subcommand 'hooks'` | A beads hook incompatibility — see below |
-
-### The beads `unrecognized subcommand 'hooks'` error
-
-This repo sets `core.hooksPath` to `.beads/hooks`, so git runs beads' hooks
-instead of `.git/hooks`. Those hooks (integration v1.1.0) call
-`bd hooks run <event>`, but the Rust beads build in use here
-(`beads-rs`, installed via cargo at `~/.cargo/bin/bd`) has no `hooks`
-subcommand. Clap exits **2**, the hook only tolerates exit codes 3 and
-124/142, so it propagates the failure and **git aborts the commit** — and
-the `pre-push` hook blocks pushing the same way.
-
-Fixed here by adding a capability guard to each file in `.beads/hooks/`:
-
-```sh
-if command -v bd >/dev/null 2>&1 && bd hooks --help >/dev/null 2>&1; then
-```
-
-If `bd` lacks `hooks`, the whole block is skipped and the hook exits 0. It's
-self-healing — if `bd` later gains the subcommand, the check passes and the
-hooks resume working, no further edit needed.
-
-Caveat: the hook files are marked *"managed by beads"*, so running
-`bd setup` again may overwrite them and reintroduce the problem. If commits
-suddenly start failing this way again, re-apply the guard. A backup of the
-original (unpatched) hooks is not kept in the repo.
-
-Nuclear option if you'd rather not use the hooks at all —
-`git config --unset core.hooksPath`. Beads still works fine from the CLI;
-you only lose its automatic export/sync around git operations.
 
 ### Undoing things (before pushing)
 
@@ -127,9 +97,7 @@ and limits:
   AI does it as part of the same action, at least faster than a human
   would. Agentic action also carries risk beyond synthesis errors: it can
   take wrong *actions* with real side effects, not just write wrong text.
-  This session had two real examples — installing the wrong `beads` npm
-  package before checking its `package.json`, and `bd init` auto-committing
-  to git without being asked. More context doesn't make that risk go away;
+  More context doesn't make that risk go away;
   it needs periodic manual spot-checking of what the agent actually *did*,
   not just what it says it did.
 - **Programs / plain files** — effectively unlimited memory and retrieval
