@@ -17,17 +17,17 @@ Dependency-ordered tracker for remaining JLPT N5 grammar items.
 
 | Phase | Grammar Form | Function / Meaning | Depends On | Repo Status |
 |---|---|---|---|---|
-| 1. Foundations | Verb Groups (G1 う / G2 る / Irregular) | Identify group before conjugating | `ます`-form | Untouched |
+| 1. Foundations | Verb Groups (G1 う / G2 る / Irregular) | Identify group before conjugating | `ます`-form | Introduced, untested (2026-12-15) |
 | 1. Foundations | Dictionary form (辞書形) | Plain non-past (`飲む`, `食べる`) | Verb groups | Untouched |
 | 1. Foundations | `ない`-form | Plain negative (`飲まない`, `食べない`) | Verb groups | Untouched |
 | 1. Foundations | `た`-form | Plain past (`飲んだ`, `食べた`) | Verb groups / `て`-form | Untouched |
-| 2. `て`-Form Core | `て`-form conjugation rules | `って`/`んで`/`いて`/`いで`/`して` | Verb groups | Untouched |
+| 2. `て`-Form Core | `て`-form conjugation rules | `って`/`んで`/`いて`/`いで`/`して` | Verb groups | Shaky (2026-12-15: `読むで` → `読んで`) |
 | 2. `て`-Form Core | `〜てください` | Polite request ("please do") | `て`-form | Logged `new`, undrilled |
 | 2. `て`-Form Core | `〜ています` | Ongoing action & resultant state | `て`-form | Only `知っています` seen |
 | 2. `て`-Form Core | `〜てもいいですか` | Asking permission ("may I?") | `て`-form | Logged `new`, undrilled |
-| 2. `て`-Form Core | `〜てはいけません` | Prohibition ("must not") | `て`-form | Untouched |
+| 2. `て`-Form Core | `〜てはいけません` | Prohibition ("must not") | `て`-form | Shaky (2026-12-15: dropped `は`, `行きます` slip) |
 | 2. `て`-Form Core | `〜て、〜` / `〜てから` | Action chaining / "after doing X" | `て`-form | Passive exposure only |
-| 3. Polite Requests | `〜ましょう` / `〜ましょうか` | "Let's..." / "Shall I/we...?" | `ます`-stem | Untouched |
+| 3. Polite Requests | `〜ましょう` / `〜ましょうか` | "Let's..." / "Shall I/we...?" | `ます`-stem | New (spontaneous `〜ましょう` 2026-12-15; `〜ましょうか` untouched) |
 | 3. Polite Requests | `〜ませんか` | Polite invitation ("won't you?") | `ます`-stem | Untouched |
 | 3. Polite Requests | `〜ないでください` | Negative request ("please don't") | `ない`-form | Untouched |
 | 4. Ability & Rules | `〜ことができます` | Core N5 "can do X" | Dictionary form | Untouched (N4 `可能形` started) |

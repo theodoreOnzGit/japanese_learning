@@ -425,6 +425,34 @@ From the Fukushima flight slide 2026-08-01.
 - **高度** — "altitude." 高 (たか/こう) + 度 (ど, "degree").
 - 高いところ — "high places," where ところ (所) = "place."
 
+#### て-form conjugation rules — `shaky`
+
+- **2026-12-15 miss:** Prompted to conjugate `読む` for prohibition, produced
+  `読むで` (`yomude`) — attached `で` directly to the dictionary form instead of
+  applying the Group 1 `む・ぶ・ぬ → んで` rule (`読む` → `読んで`).
+- **Next drill needed:** Systematic Phase 1 → 2 foundation (Verb Groups
+  first, then Group 1 `て`-form sound-change buckets: `う・つ・る → って`,
+  `む・ぶ・ぬ → んで`, `く → いて`, `ぐ → いで`, `す → して`, `行く → 行って`).
+
+#### 〜てはいけません (prohibition: "must not do") — `shaky`
+
+- **2026-12-15 evidence:**
+  - **Miss 1:** Prompted for "You must not take pictures" (with `写真` +
+    `撮って` given). Produced `写真を撮って行きます、いけません` — dropped
+    topic/contrast particle `は` and had an `行きます` interference slip before
+    self-correcting to `いけません`. Target: `写真を撮ってはいけません`.
+  - **Miss 2:** Prompted for "You must not read" (`読む`). Produced `読むで`
+    (conjugation miss above); repeated `読んではいけません` cleanly after
+    correction.
+- **Rule:** `[て-form] + は + いけません` (don't drop `は`, and keep
+  `いけません` distinct from `行きます`).
+
+#### 〜ましょう ("let's...") — `new` (spontaneous use, 2026-12-15)
+
+Spontaneously produced `続けましょう` (2×) and `休みましょう` (1×) in
+conversation. Single-session evidence only; `〜ましょうか` ("shall I/we...?")
+not yet practiced.
+
 ### Stretch (N4)
 
 #### Connector map — what joins what — `new`

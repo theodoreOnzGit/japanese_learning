@@ -294,6 +294,12 @@ Neighbours:
 - **完全に (かんぜんに)** — completely, neutral/clinical.
 - **全然 (ぜんぜん)** — "(not) at all," usually needs a negative.
 
+#### 正解（せいかい）です — `new`
+
+Logged 2026-12-15 (user asked what `正解です` means). Meaning: "Correct /
+That's the right answer." Note pronunciation is `せいかい` (`seikai`), not
+`seikain`.
+
 ### Stretch (N4)
 
 #### Interjections: へえ / え〜 / えっ / ええ — `shaky`

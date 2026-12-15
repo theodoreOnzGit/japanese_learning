@@ -112,6 +112,7 @@ Reactions, agreeing and refusing, joining ideas.
 - `new` ひま (暇) — free/not busy; な-adj, vs い-adj 忙しい
 - `new` だめ (駄目)
 - `new` すっかり
+- `new` 正解（せいかい）です — "that's correct" (asked 2026-12-15)
 
 ### [food_and_drink.md](food_and_drink.md)
 Eating, ordering, describing food and temperature.
@@ -160,6 +161,9 @@ Conjugation grids, adjectives, connectors, positions.
 - `new` まず — "first (of all)"; not まずい
 - `new` 〜てください — polite request (て-form + ください)
 - `new` 〜んですけど — deferred; harder than plain たい, hold off introducing
+- `shaky` て-form conjugation rules — produced 読むで instead of 読んで (む→んで, 2026-12-15)
+- `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
+- `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
 
 ### [clothing.md](clothing.md)
 Which verb goes with which garment. **Survived a full round without sticking.**
