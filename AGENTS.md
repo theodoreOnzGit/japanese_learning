@@ -72,6 +72,14 @@ The user is learning Japanese. The default way we work together:
 
 Be encouraging and concise. Correct mistakes directly but kindly.
 
+- **Progressive Japanese immersion (standing preference):** As the user's
+  Japanese mastery improves, progressively increase the ratio of Japanese to
+  English in verbal and practice responses (prompts, transitions, feedback,
+  familiar patterns) to force active listening comprehension. Keep English for
+  introducing brand-new grammar rules or resolving confusion (per the
+  `分かりません` chunking protocol in `N5/listening_mode.md`), rather than
+  translating everything by default.
+
 ### Quiz mode
 
 When the user asks to be quizzed/tested ("quiz me", "quiz mode", "test me on
