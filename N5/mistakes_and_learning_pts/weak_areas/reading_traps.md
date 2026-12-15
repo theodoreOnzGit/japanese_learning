@@ -67,6 +67,19 @@ Mirrors the cold side, which uses two *different words* instead
 (つめたい touch / さむい ambient) — so the same semantic split is lexical for cold
 and orthographic for hot. Full entry: `food_and_drink.md`.
 
+### Near-homophone / reading slips
+
+#### `飲みます` (`のみます`, drink) vs `読みます` (`よみます`, read) — `shaky`
+
+Logged 2026-12-15. When reading `コーヒーを飲みます` aloud in a passage that
+also contained `読めます`, read it as `コーヒーをよみます` (`yomimasu`) while
+translating it as "drink coffee."
+
+- One-consonant swap (`n` vs `y`); watch when both verbs appear nearby.
+
+- **Minor reading note (2026-12-15):** `毎朝` (`まいあさ`) was read aloud as
+  `maina sa` — watch item.
+
 ### Long-vowel spelling: おお vs おう
 
 #### 遠い (とおい) — written ~~とおおい~~ — `shaky`

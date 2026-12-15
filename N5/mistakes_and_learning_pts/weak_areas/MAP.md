@@ -144,7 +144,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `shaky` です past でした + **the い-adjective trap** (quiz miss 2026-07-25)
 - `shaky` Positional nouns — 上/下/中/前/後ろ/横/隣/近く/間
 - `shaky` 多い / 少ない — misread as すきない; predicative (人が多い), not 多い人
-- `shaky` Potential form 買えます — 1× correct unaided
+- `shaky` Potential form (可能形) — Group 1 (-emasu) vs Group 2 (-raremasu) confusion (2026-12-15 miss: `よられます` for `読めます`); needs production contrast
 - `new` ます-form four-way grid
 - `shaky` **だけ / しか〜ない — "only"** — recognized but not yet producible unaided (すししか食べません, 2026-08-06)
 - `new` 両親 / ご両親 — parents
@@ -195,6 +195,7 @@ Cross-cutting: homophones, multi-reading kanji, pronunciation.
 - `new` まず vs まずい — one extra mora, unrelated meaning
 - `new` かった (い-adj past) vs かつ／カツ — dropped sokuon drifting toward a different word; recurring 3rd session running ("takakatsu", 2026-08-07)
 - `new` Pitch accent — untestable by transcript-only voice tools per ChatGPT's own admission (2026-08-07); treat feedback as rhythm/mora-timing, not verified pitch
+- `shaky` 飲みます vs 読みます — read コーヒーを飲みます as よみます (2026-12-15)
 
 ### [class_raw_notes.md](class_raw_notes.md)
 The user's unedited class jottings, kept verbatim as source of truth, with

@@ -482,6 +482,12 @@ meaning). See `reading_traps.md`.
 て-form-links-clauses job as any other verb chaining, applied to
 direction-giving specifically. See `travel_and_transport.md`.
 
+**て-form action chaining (passive exposure only, 2026-12-15):** saw
+毎朝六時に起きて、コーヒーを飲みます / 少しのんびりして、日本語のニュースが
+読めます / 電車に乗って、会社へ行きます. Correctly parsed sentence 1 meaning
+("every morning at 6 o'clock I get up... drink coffee after that"), but **did not
+produce** て-form unaided. Do not credit as production or promote status.
+
 #### 〜てください — polite request — `new`
 
 Recognized correctly, class mode: 続けます → **続けて**ください ("please
@@ -529,20 +535,35 @@ same topic without repeating です — a て-form for the copula.
 
 Full write-up: `N5.tex` → Grammar → "Linking です with で".
 
-#### Potential form (可能形) — `shaky` (1× correct unaided)
+#### Potential form (可能形) — `shaky`
 
 From a self-produced sentence 2026-07-25: 「Orchard Roadで買えます」— correct on
-first attempt. One more clean use clears it.
+first attempt. Demoted/reset from "1× correct unaided" on 2026-12-15 (user
+explicitly flagged as "all very new to me").
 
-**Formation (う-verb/godan):** swap final -u → -eru, then polite -masu.
-買**う** → 買**える** → 買**えます**. Same for 飲む→飲める, 話す→話せる.
+**2026-12-15 evidence:**
+- **Miss:** Prompted to form "can read a book" (`本を読みます` → potential).
+  Produced `本がよ...られます` (`hon ga yo... raremasu`), over-applying Group 2
+  `-られます` to Group 1 `読む` (note: partially confounded by an earlier
+  assistant slip `nomeraremasu`, now corrected).
+- **Partial hit:** Correctly applied the object-particle shift `を` → `が`
+  (`本が...`) and repeated `本が読めます` accurately after correction.
+
+**Rules:**
+- **Group 1 (う-verbs):** shift pre-`ます` `i`-sound → `e` + `ます`
+  (`飲みます` → `飲めます`, `読みます` → `読めます`, `話します` → `話せます`,
+  `買います` → `買えます`). Never `-られます`.
+- **Group 2 (る-verbs):** drop `ます` + `られます` (`食べます` → `食べられます`).
+- **Irregulars:** `します` → `できます`, `来ます` → `来られます`.
+- **Particle:** object `を` normally shifts to `が` (`本が読めます`,
+  `紅茶が買えます`). Both `を` and `が` are heard; `が` is more natural.
+
+**Next drill needed:** Spoken/written *production* contrast between Group 1
+(`-emasu`) and Group 2 (`-raremasu`), not recognition.
 
 **で vs に:** で marks the *location of an action* (買う is an action →
 Orchard Road**で**買えます). に marks location of *existence* (あります/います) or
 a goal/destination.
-
-**Object particle shift を→が:** like 〜たい (水**が**飲みたい), potential verbs
-often prefer が: 紅茶**が**買えます. Both are heard; が is more natural.
 
 **Second way to say "can": [dictionary form] + ことができます.** Note, class
 mode 2026-08-15: たのしむことができます ("able to enjoy"). Attaches to the
