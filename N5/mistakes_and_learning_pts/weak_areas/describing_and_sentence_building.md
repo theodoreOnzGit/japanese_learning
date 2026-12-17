@@ -425,6 +425,21 @@ From the Fukushima flight slide 2026-08-01.
 - **高度** — "altitude." 高 (たか/こう) + 度 (ど, "degree").
 - 高いところ — "high places," where ところ (所) = "place."
 
+#### ない-form (plain negative) — `shaky`
+
+- **2026-12-17 drill (3/4):** `買わない` ✓, `行かない` ✓, `食べない` ✓; missed
+  `飲みます` → `飲みない` (corrected to `飲まない`).
+- **Key breakthrough:** Separated verb groups (Group 1 / Group 2 / Irregular)
+  from adjective types (`い`-adj `-くない` vs `な`-adj), and nailed the
+  `い → わ` shift (`買います` → `買わない`).
+- **Rules:**
+  - **Group 1 (う-verbs):** shift pre-`ます` `i`-sound → `a` + `ない`
+    (`飲みます` → `飲まない`, `行きます` → `行かない`); if `ます`-stem ends
+    in `い`, shift `い` → `わ` + `ない` (`買います` → `買わない`).
+  - **Group 2 (る-verbs):** drop `ます` + `ない` (`食べます` → `食べない`).
+  - **Irregulars:** `します` → `しない`, `来ます` → `来ない（こない）`.
+- **Next drill needed:** Cold mixed drilling + irregulars (`しない`, `来ない`).
+
 #### て-form conjugation rules — `shaky`
 
 - **2026-12-15 miss:** Prompted to conjugate `読む` for prohibition, produced

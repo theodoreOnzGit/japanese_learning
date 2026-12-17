@@ -164,6 +164,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `shaky` て-form conjugation rules — produced 読むで instead of 読んで (む→んで, 2026-12-15)
 - `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
 - `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
+- `shaky` ない-form (plain negative) — 3/4 on 2026-12-17 (買わない/行かない/食べない ✓; missed 飲みます→飲みない); needs cold mixed + irregulars
 
 ### [clothing.md](clothing.md)
 Which verb goes with which garment. **Survived a full round without sticking.**
