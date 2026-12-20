@@ -135,6 +135,7 @@ Counting, counters, dates. **Extra quiz weight per `quiz_mode.md`.**
 - `new` Relative years — 今年 ことし; 年 reads ねん or とし
 - `new` 一日中 — "all day"; suffix, no particle
 - `new` 泊 counter (いっぱく/にはく/さんぱく) — 1× spontaneous correct use 2026-08-30
+- `shaky` 午前 (AM) vs 午後 (PM, incl. night hours like 午後十時) — needed clarification on 2026-12-20
 
 ### [describing_and_sentence_building.md](describing_and_sentence_building.md)
 Conjugation grids, adjectives, connectors, positions.

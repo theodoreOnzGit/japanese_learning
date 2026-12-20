@@ -9,6 +9,16 @@ This directly addresses the standing top priority in
 `mistakes_and_learning_pts/weak_areas/MAP.md` → **listening comprehension**:
 production is currently ahead of listening (see that file for the evidence).
 
+**Default session-start drill (standing preference, 2026-12-20):** When
+starting practice (unless another mode is requested), default to a listening
+comprehension drill of about 5–10 sentences.
+
+**News 会話 (kaiwa) workflow:** For news discussions, use Google Search to
+pull recent NHK NEWS WEB EASY (`https://news.web.nhk/news/easy/`) or easy
+Japanese news articles (rather than direct site fetches), summarize/present
+them in 5–10 sentence N5-friendly chunks, and then follow up with 会話
+(kaiwa) — Japanese conversation and discussion about the story.
+
 ## Goal
 
 Build listening comprehension from short, familiar N5-style sentences toward

@@ -531,6 +531,12 @@ direction-giving specifically. See `travel_and_transport.md`.
 ("every morning at 6 o'clock I get up... drink coffee after that"), but **did not
 produce** て-form unaided. Do not credit as production or promote status.
 
+**て-form chain listening tendency (2026-12-20):** in a two-verb `〜て` chain
+(`夜は料理をして、ゆっくり休みます`), caught the final gist (answered `寝ます`)
+while dropping the first action (`料理をして`). Needs a quick re-check on
+catching both actions in a `〜て`-chained sentence. (Tracked a 5-sentence
+weekend passage with `〜て` and `〜てから` cleanly when anchored to `お昼`.)
+
 #### 〜てください — polite request — `new`
 
 Recognized correctly, class mode: 続けます → **続けて**ください ("please

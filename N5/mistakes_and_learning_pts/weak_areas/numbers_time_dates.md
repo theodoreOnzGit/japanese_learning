@@ -202,6 +202,17 @@ Reading trap: 年 reads **ねん** in 去年/来年 but **とし** in 今年/毎
 inconsistent. Like きょう, 今年 works as a bare time adverb: 今年 日本語を
 勉強します。
 
+#### 午前 (AM) vs 午後 (PM) — `shaky`
+
+Logged 2026-12-20 (listening comprehension). Heard `午後十時` and paused to
+check whether `午後` only meant afternoon or sounded like morning. Once
+clarified (**午前** = AM / before noon, **午後** = PM / after noon, including
+evening/night hours like 10:00 PM), confirmed the meaning accurately ("at 10:00
+p.m., leave the company").
+
+- **Strength preserved:** Actively asked for clarification instead of guessing
+  blindly.
+
 ## Cultural
 
 Nothing logged yet. Candidates: the 元号 era system (令和), why 4 and 9 are

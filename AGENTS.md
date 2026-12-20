@@ -1,5 +1,11 @@
 # Agent Instructions
 
+## Git workflow
+
+- When the user says **"update the learning repository"** (or similar handover
+  updates to this repo), commit and push the changes to `main` automatically
+  without waiting for a separate push confirmation.
+
 ## Non-Interactive Shell Commands
 
 **ALWAYS use non-interactive flags** with file operations to avoid hanging on confirmation prompts.
@@ -113,6 +119,15 @@ from quiz mode: this is comprehension-first (the user has to understand
 `roleplay_coach_prompt.md`, which shares the same scenario set but is
 production-focused for external voice tools. Logs into the same
 `weak_areas/` system as every other mode — no separate tracker.
+
+- **Default session-start drill (standing preference, 2026-12-20):** When
+  starting practice (unless another mode is requested), default to a listening
+  comprehension drill of about 5–10 sentences.
+- **News 会話 (kaiwa) workflow:** For news discussions, use Google Search to
+  pull recent NHK NEWS WEB EASY (`https://news.web.nhk/news/easy/`) or easy
+  Japanese news articles (rather than direct site fetches), summarize/present
+  them in 5–10 sentence N5-friendly chunks, and then follow up with 会話
+  (kaiwa) — Japanese conversation and discussion about the story.
 
 ### Dogfooding kopitiam (standing rule)
 
