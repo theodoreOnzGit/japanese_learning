@@ -5,6 +5,11 @@
 - When the user says **"update the learning repository"** (or similar handover
   updates to this repo), commit and push the changes to `main` automatically
   without waiting for a separate push confirmation.
+- **Self-contained handovers (standing preference, 2026-12-21):** When the
+  user asks for a **handover**, do **not** assume the receiving agent has
+  GitHub or repo access. Inline all needed rules, weak areas, recent misses,
+  and session focus in a single copy-pasteable block rather than referencing
+  file paths like `AGENTS.md` or `MAP.md`.
 
 ## Non-Interactive Shell Commands
 
