@@ -300,6 +300,18 @@ Logged 2026-12-15 (user asked what `正解です` means). Meaning: "Correct /
 That's the right answer." Note pronunciation is `せいかい` (`seikai`), not
 `seikain`.
 
+#### どんな〜 / 曲（きょく） — `new`
+
+- **2026-12-21 listening miss:** Missed `どんな曲` ("what kind of song/piece")
+  during audio-only comprehension. Target vocab for next session:
+  - **どんな〜** — "what kind of ~" (e.g. `どんな曲`)
+  - **曲（きょく）** — song / musical piece
+- **Listening pacing note (2026-12-21):** Keep spoken prompts to 1–2 short
+  clauses (audio-first, no text on pass 1; reveal text on pass 2). Note
+  strength: used `すみません、分かりません` cleanly to recover instead of
+  freezing, and produced hobbies/preferences on the fly (`うなぎ、大好きです`,
+  `ギターを弾きます`).
+
 ### Stretch (N4)
 
 #### Interjections: へえ / え〜 / えっ / ええ — `shaky`

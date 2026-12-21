@@ -21,7 +21,7 @@ Dependency-ordered tracker for remaining JLPT N5 grammar items.
 | 1. Foundations | Dictionary form (辞書形) | Plain non-past (`飲む`, `食べる`) | Verb groups | Untouched |
 | 1. Foundations | `ない`-form | Plain negative (`飲まない`, `食べない`) | Verb groups | Shaky (2026-12-17: 3/4; `飲まない` miss; cold mixed + irregulars next) |
 | 1. Foundations | `た`-form | Plain past (`飲んだ`, `食べた`) | Verb groups / `て`-form | Untouched |
-| 2. `て`-Form Core | `て`-form conjugation rules | `って`/`んで`/`いて`/`いで`/`して` | Verb groups | Shaky (2026-12-15: `読むで` → `読んで`) |
+| 2. `て`-Form Core | `て`-form conjugation rules | `って`/`んで`/`いて`/`いで`/`して` | Verb groups | Shaky (2026-12-21: `んで`/`いて`/`行って`/`して` ✓; `帰て`→`帰って`, `話すて`→`話して`) |
 | 2. `て`-Form Core | `〜てください` | Polite request ("please do") | `て`-form | Logged `new`, undrilled |
 | 2. `て`-Form Core | `〜ています` | Ongoing action & resultant state | `て`-form | Only `知っています` seen |
 | 2. `て`-Form Core | `〜てもいいですか` | Asking permission ("may I?") | `て`-form | Logged `new`, undrilled |

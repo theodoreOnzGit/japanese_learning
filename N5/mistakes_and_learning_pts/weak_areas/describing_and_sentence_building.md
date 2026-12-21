@@ -202,7 +202,7 @@ From class 2026-07-18. です (polite copula) has a four-form grid:
 This trap recurs everywhere: 同じでした (noun/な-adj ✓), 危険じゃなかった (な-adj
 ✓), 多かった/少なかった (い-adj ✓).
 
-#### ます-form conjugation grid — `new`
+#### ます-form conjugation grid — `shaky`
 
 From class 2026-07-18. Same past/negative axes as です→でした:
 
@@ -213,6 +213,10 @@ From class 2026-07-18. Same past/negative axes as です→でした:
 
 Endings stack: あげ + ません + でした → "did not give." Note でした reappears —
 the same past marker from です, reused for the ます-negative past.
+
+- **2026-12-21 miss (tense matching):** Answered a past-tense listening prompt
+  with `本を読みます` instead of `本を読みました` — match `〜ました` when
+  recounting past events.
 
 #### が vs は — `new` (1× correct spontaneous use, 1× miss)
 
@@ -445,9 +449,15 @@ From the Fukushima flight slide 2026-08-01.
 - **2026-12-15 miss:** Prompted to conjugate `読む` for prohibition, produced
   `読むで` (`yomude`) — attached `で` directly to the dictionary form instead of
   applying the Group 1 `む・ぶ・ぬ → んで` rule (`読む` → `読んで`).
-- **Next drill needed:** Systematic Phase 1 → 2 foundation (Verb Groups
-  first, then Group 1 `て`-form sound-change buckets: `う・つ・る → って`,
-  `む・ぶ・ぬ → んで`, `く → いて`, `ぐ → いで`, `す → して`, `行く → 行って`).
+- **2026-12-21 evidence:**
+  - **Hits:** Consistently nailed `む・ぶ・ぬ → んで` (`読んで`, `飲んで`),
+    `く → いて` (`書いて`), the `行く → 行って` exception, and `する → して`.
+  - **Miss 1 (sokuon `っ`):** Said `帰て` before self-correcting to `帰って`
+    (`かえって`) — keep the double consonant/pause crisp for `う・つ・る → って`.
+  - **Miss 2 (`す`-ending):** Said `話すて` (attached `て` to dictionary form)
+    instead of `話して` (`はなして`, drop `す` + `して`).
+- **Next drill needed:** Quick warm-up on `す → して` (`話す`, `貸す`, `出す`,
+  `消す`) and `う・つ・る → って` (`帰る`, `待つ`, `買う`).
 
 #### 〜てはいけません (prohibition: "must not do") — `shaky`
 

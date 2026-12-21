@@ -113,6 +113,7 @@ Reactions, agreeing and refusing, joining ideas.
 - `new` だめ (駄目)
 - `new` すっかり
 - `new` 正解（せいかい）です — "that's correct" (asked 2026-12-15)
+- `new` どんな〜 / 曲（きょく） — missed `どんな曲` in audio-only listening (2026-12-21)
 
 ### [food_and_drink.md](food_and_drink.md)
 Eating, ordering, describing food and temperature.
@@ -136,6 +137,8 @@ Counting, counters, dates. **Extra quiz weight per `quiz_mode.md`.**
 - `new` 一日中 — "all day"; suffix, no particle
 - `new` 泊 counter (いっぱく/にはく/さんぱく) — 1× spontaneous correct use 2026-08-30
 - `shaky` 午前 (AM) vs 午後 (PM, incl. night hours like 午後十時) — needed clarification on 2026-12-20
+- `shaky` Frequency expressions (`〜回` / `週に〜回`) — said `2から3まで、晩` instead of `週に2、3回` (2026-12-21)
+- `new` 夜 (よる) vs 晩 (ばん) — target vocab (2026-12-21)
 
 ### [describing_and_sentence_building.md](describing_and_sentence_building.md)
 Conjugation grids, adjectives, connectors, positions.
@@ -147,7 +150,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `shaky` Positional nouns — 上/下/中/前/後ろ/横/隣/近く/間
 - `shaky` 多い / 少ない — misread as すきない; predicative (人が多い), not 多い人
 - `shaky` Potential form (可能形) — Group 1 (-emasu) vs Group 2 (-raremasu) confusion (2026-12-15 miss: `よられます` for `読めます`); needs production contrast
-- `new` ます-form four-way grid
+- `shaky` ます-form four-way grid — 2026-12-21 tense-matching miss (`本を読みます` instead of `読みました`)
 - `shaky` **だけ / しか〜ない — "only"** — recognized but not yet producible unaided (すししか食べません, 2026-08-06)
 - `new` 両親 / ご両親 — parents
 - `new` **あまり / 全然 + negative** — negative-polarity family; あまり softens, 全然 is blunt
@@ -162,7 +165,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `new` まず — "first (of all)"; not まずい
 - `new` 〜てください — polite request (て-form + ください)
 - `new` 〜んですけど — deferred; harder than plain たい, hold off introducing
-- `shaky` て-form conjugation rules — produced 読むで instead of 読んで (む→んで, 2026-12-15)
+- `shaky` て-form conjugation rules — 2026-12-21: `んで`/`いて`/`行って`/`して` ✓; missed `帰て`→`帰って` (sokuon) and `話すて`→`話して` (`す→して`)
 - `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
 - `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
 - `shaky` ない-form (plain negative) — 3/4 on 2026-12-17 (買わない/行かない/食べない ✓; missed 飲みます→飲みない); needs cold mixed + irregulars

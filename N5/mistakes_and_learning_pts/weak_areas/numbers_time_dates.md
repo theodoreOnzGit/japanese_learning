@@ -213,6 +213,21 @@ p.m., leave the company").
 - **Strength preserved:** Actively asked for clarification instead of guessing
   blindly.
 
+#### Frequency expressions (`〜回` / `週に〜回`) — `shaky`
+
+- **2026-12-21 miss:** Said `毎週、2から3まで、晩` for "2–3 evenings a week."
+  Use the counter **〜回（かい）** instead of `から〜まで`:
+  - **週に2、3回**（しゅうに に、さんかい）— "2–3 times a week"
+  - **毎週2、3回、夜に練習します** — "I practice 2–3 times every week at night"
+- **Next drill needed:** Practice `週に〜回` (frequency) and `〜時間`
+  (duration) in short routine Q&A.
+
+#### 夜 (よる) vs 晩 (ばん) — `new`
+
+Target vocab flagged 2026-12-21 (for next session introduction alongside
+frequency expressions). Both relate to evening/night; contrast when introducing
+`夜に練習します` vs `晩ごはん` / `今晩`.
+
 ## Cultural
 
 Nothing logged yet. Candidates: the 元号 era system (令和), why 4 and 9 are
