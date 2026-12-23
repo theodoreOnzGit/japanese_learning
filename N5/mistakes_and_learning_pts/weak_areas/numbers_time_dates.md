@@ -99,6 +99,11 @@ questioning isn't the same as being solid; per the mastery bar, this needed
 2+ correct unaided across separate sessions before de-weighting, which hadn't
 actually happened yet. Counters remain broadly weak, not narrowly weak.
 
+**Update (2026-12-23):** Asked for `3本（さんぼん）` of practice. `本` is for
+long, cylindrical objects (pens, bottles, trains). For practice questions or
+rounds, use **`3問（さんもん）`** (3 questions), **`3回（さんかい）`**
+(3 times/rounds), or **`3つ（みっつ）`** (general).
+
 #### Large-number sound changes — `new`
 
 From class 2026-07-25. The hundreds and thousands shift the same way counters do:

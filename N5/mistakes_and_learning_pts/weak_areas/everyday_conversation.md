@@ -312,6 +312,11 @@ That's the right answer." Note pronunciation is `せいかい` (`seikai`), not
   freezing, and produced hobbies/preferences on the fly (`うなぎ、大好きです`,
   `ギターを弾きます`).
 
+#### リスニングの練習をお願いします — `new`
+
+Logged 2026-12-23 (active recall): asked how to request listening practice,
+then used `リスニングの練習をお願いします` unprompted a few turns later.
+
 ### Stretch (N4)
 
 #### Interjections: へえ / え〜 / えっ / ええ — `shaky`

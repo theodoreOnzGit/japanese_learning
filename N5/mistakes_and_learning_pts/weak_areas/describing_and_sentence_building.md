@@ -456,8 +456,17 @@ From the Fukushima flight slide 2026-08-01.
     (`かえって`) — keep the double consonant/pause crisp for `う・つ・る → って`.
   - **Miss 2 (`す`-ending):** Said `話すて` (attached `て` to dictionary form)
     instead of `話して` (`はなして`, drop `す` + `して`).
+- **2026-12-23 evidence:** Nailed `待ちます → 待って` (linked to `ちょっと待って`)
+  and `書きます → 書いて`; self-corrected `読み → 読んで` mid-sentence without a
+  prompt. Keep `shaky` pending another clean `す → して` & `帰って` round.
 - **Next drill needed:** Quick warm-up on `す → して` (`話す`, `貸す`, `出す`,
-  `消す`) and `う・つ・る → って` (`帰る`, `待つ`, `買う`).
+  `消す`) and `帰る → 帰って`.
+
+#### 〜ています (present progressive) — `shaky`
+
+- **2026-12-23 miss (trailing `か`):** Produced `ギターを弾いていますか？` when
+  making a statement ("I am playing guitar"). Adding `か` turns it into a
+  question; drop `か` → **`ギターを弾いています`**.
 
 #### 〜てはいけません (prohibition: "must not do") — `shaky`
 
@@ -546,6 +555,16 @@ produce** て-form unaided. Do not credit as production or promote status.
 while dropping the first action (`料理をして`). Needs a quick re-check on
 catching both actions in a `〜て`-chained sentence. (Tracked a 5-sentence
 weekend passage with `〜て` and `〜てから` cleanly when anchored to `お昼`.)
+
+**て-form chaining drills (2026-12-23):** 8/8 core comprehension in
+two-action past-tense listening drills. Started chaining naturally instead of
+splitting into two sentences (`パスタを食べて、アイスクリームを買いました`,
+`コーヒーを飲んで、友達と話しました`) and self-corrected `食べます → 食べました`
+mid-sentence. Two quick fixes:
+- **Location particle `で` vs object `を`:** Said `カフェを…お茶を飲みました`
+  instead of `カフェでお茶を飲みました` (`で` marks where an action happens).
+- **First location dropped:** In `駅へ行って、電車に乗りました`, caught `行って`
+  and the second half but dropped `駅へ`.
 
 #### 〜てください — polite request — `new`
 

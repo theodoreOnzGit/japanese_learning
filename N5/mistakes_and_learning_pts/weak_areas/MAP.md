@@ -114,6 +114,7 @@ Reactions, agreeing and refusing, joining ideas.
 - `new` すっかり
 - `new` 正解（せいかい）です — "that's correct" (asked 2026-12-15)
 - `new` どんな〜 / 曲（きょく） — missed `どんな曲` in audio-only listening (2026-12-21)
+- `new` リスニングの練習をお願いします — active recall (2026-12-23)
 
 ### [food_and_drink.md](food_and_drink.md)
 Eating, ordering, describing food and temperature.
@@ -127,7 +128,7 @@ Eating, ordering, describing food and temperature.
 Counting, counters, dates. **Extra quiz weight per `quiz_mode.md`.**
 - `shaky` Days of the month — 1–10, 14, 20, 24 are irregular
 - `shaky` Months — 4月 しがつ / 7月 しちがつ / 9月 くがつ
-- `shaky` Counters (助数詞) — broadly weak, not narrowly; 人 AND 本 both re-missed 2026-08-07 after looking solid the day before
+- `shaky` Counters (助数詞) — broadly weak, not narrowly; 人 AND 本 both re-missed 2026-08-07; 2026-12-23 asked for `3本` of practice instead of `3問` / `3回` / `3つ`
 - `new` Large numbers — 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく…
 - `new` Decimals — てん
 - `new` Relative days — きのう set; no particle
@@ -144,7 +145,7 @@ Counting, counters, dates. **Extra quiz weight per `quiz_mode.md`.**
 Conjugation grids, adjectives, connectors, positions.
 - `new` **が vs は — new information sits before が, after は**; は/が never stack (miss: ご質問がはありますか, 2026-08-06)
 - `new` **が / でも / けど — "but"**; が-conjunction vs が-subject disambiguated by position
-- `shaky` **Location particle dropped before place names — 3 instances**
+- `shaky` **Location particle dropped before place names — 3 instances** (plus 2026-12-23 `カフェを` instead of `カフェで` & dropped `駅へ`)
 - `shaky` **い / な adjective conjugation — full grid** — な-adjectives solidifying (安全でした ✓, held up again 2026-08-07); い-adjective past (かった/くなかった) is the consistent blocker across 3 sessions, incl. dropped sokuon and かった→かつ mispronunciation ("takakatsu")
 - `shaky` です past でした + **the い-adjective trap** (quiz miss 2026-07-25)
 - `shaky` Positional nouns — 上/下/中/前/後ろ/横/隣/近く/間
@@ -165,7 +166,8 @@ Conjugation grids, adjectives, connectors, positions.
 - `new` まず — "first (of all)"; not まずい
 - `new` 〜てください — polite request (て-form + ください)
 - `new` 〜んですけど — deferred; harder than plain たい, hold off introducing
-- `shaky` て-form conjugation rules — 2026-12-21: `んで`/`いて`/`行って`/`して` ✓; missed `帰て`→`帰って` (sokuon) and `話すて`→`話して` (`す→して`)
+- `shaky` て-form conjugation rules — 2026-12-23: `待って`/`書いて`/`読んで` ✓; confirm `す→して` and `帰って`
+- `shaky` 〜ています (present progressive) — 2026-12-23 trailing `か` slip (`ギターを弾いていますか？` for statement)
 - `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
 - `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
 - `shaky` ない-form (plain negative) — 3/4 on 2026-12-17 (買わない/行かない/食べない ✓; missed 飲みます→飲みない); needs cold mixed + irregulars
