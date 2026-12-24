@@ -79,6 +79,9 @@ translating it as "drink coffee."
 
 - **Minor reading note (2026-12-15):** `毎朝` (`まいあさ`) was read aloud as
   `maina sa` — watch item.
+- **Pronunciation watch (2026-12-24):** `原子` (`げんし`, atom) briefly
+  slipped to `tenshi` during rapid drilling; keep distinct from `電子`
+  (`でんし`, electron). See `nuclear_and_science.md`.
 
 ### Long-vowel spelling: おお vs おう
 

@@ -62,9 +62,27 @@ Confirmed: **核 alone carries no weapons implication** — it's the general
 "nuclear" root. 原子力 leans power/energy industry; 核科学者 leans nuclear
 physics.
 
+- **2026-12-24 pronunciation slip:** During rapid drilling of `原子（げんし）`,
+  briefly slipped into `"tenshi"`. Keep distinct from **`電子（でんし）`**
+  ("electron") when drilling science vocabulary.
+
+#### 核分裂（かくぶんれつ, "nuclear fission"） — `new`
+
+Logged 2026-12-24. Recalled and pronounced accurately at the start of the
+session. Needs cold recall on a separate day before promoting.
+
+#### 原子力科学者（げんしりょくかがくしゃ, "nuclear scientist"） — `shaky`
+
+Logged 2026-12-24. Needed a recall prompt initially, then drilled cleanly by
+chunking (`原子 → 原子力 → 科学者`). Single-session repetition only — test cold
+at the start of the next session.
+
 #### 科学者 (かがくしゃ, "scientist") — `shaky`
 
 **Garbled on first attempt (2026-07-25):** produced 「くがくがくしゃ」.
+
+**2026-12-24 update:** Confirmed meaning ("scientist") and drilled cleanly.
+Keep `shaky` pending cold recall on a separate day.
 
 科学者 = 科学 ("science") + 者 (person-suffix, same as 医者/忍者/学者).
 

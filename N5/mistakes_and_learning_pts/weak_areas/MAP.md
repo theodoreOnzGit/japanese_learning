@@ -115,6 +115,7 @@ Reactions, agreeing and refusing, joining ideas.
 - `new` 正解（せいかい）です — "that's correct" (asked 2026-12-15)
 - `new` どんな〜 / 曲（きょく） — missed `どんな曲` in audio-only listening (2026-12-21)
 - `new` リスニングの練習をお願いします — active recall (2026-12-23)
+- `new` 簡単な会話 / 簡単（かんたん） vs 難しい（むずかしい） — introduced/confirmed (2026-12-24)
 
 ### [food_and_drink.md](food_and_drink.md)
 Eating, ordering, describing food and temperature.
@@ -181,7 +182,9 @@ Which verb goes with which garment. **Survived a full round without sticking.**
 ### [nuclear_and_science.md](nuclear_and_science.md)
 The user's own subject; source of the Fukushima deck.
 - `shaky` 放射線 vs 核エネルギー — quiz miss, substituted one for the other
-- `shaky` 科学者 — garbled as くがくがくしゃ
+- `shaky` 科学者 — garbled as くがくがくしゃ (2026-07-25); drilled cleanly 2026-12-24
+- `shaky` 原子力科学者（げんしりょくかがくしゃ） — needed prompt, drilled via chunking (2026-12-24)
+- `new` 核分裂（かくぶんれつ） — recalled/pronounced accurately (2026-12-24)
 - `new` 原発 (げんぱつ)
 - `new` 線量計 / 調べる / 危険 / どのくらい
 - `new` 核 vs 原子 vs 原子力
@@ -207,6 +210,7 @@ Cross-cutting: homophones, multi-reading kanji, pronunciation.
 - `new` かった (い-adj past) vs かつ／カツ — dropped sokuon drifting toward a different word; recurring 3rd session running ("takakatsu", 2026-08-07)
 - `new` Pitch accent — untestable by transcript-only voice tools per ChatGPT's own admission (2026-08-07); treat feedback as rhythm/mora-timing, not verified pitch
 - `shaky` 飲みます vs 読みます — read コーヒーを飲みます as よみます (2026-12-15)
+- `shaky` 原子（げんし） vs 電子（でんし） — slipped to `tenshi` during rapid drilling (2026-12-24)
 
 ### [class_raw_notes.md](class_raw_notes.md)
 The user's unedited class jottings, kept verbatim as source of truth, with

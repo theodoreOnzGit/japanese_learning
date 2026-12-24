@@ -317,6 +317,19 @@ That's the right answer." Note pronunciation is `せいかい` (`seikai`), not
 Logged 2026-12-23 (active recall): asked how to request listening practice,
 then used `リスニングの練習をお願いします` unprompted a few turns later.
 
+#### 簡単な会話（かんたんなかいわ） / 簡単 vs 難しい — `new`
+
+Logged 2026-12-24. `簡単な会話` ("simple conversation") introduced on request;
+`簡単（かんたん）` (`な`-adj, easy/simple) and `難しい（むずかしい）`
+(`い`-adj, difficult) confirmed as opposites.
+
+- **Classroom Japanese used cleanly (2026-12-24):** `もう一度お願いします`,
+  `フリガナお願いします`, `そうですか`, `今休みましょう` / `今、休みます`,
+  `お疲れ様でした`, `また`.
+- **Tutor note (2026-12-24):** Learner relies on context to follow full
+  Japanese replies — keep feedback slightly simpler or pair unfamiliar phrases
+  with brief furigana/glosses.
+
 ### Stretch (N4)
 
 #### Interjections: へえ / え〜 / えっ / ええ — `shaky`
