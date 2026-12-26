@@ -186,7 +186,7 @@ The user's own subject; source of the Fukushima deck.
 - `shaky` 原子力科学者（げんしりょくかがくしゃ） — needed prompt, drilled via chunking (2026-12-24)
 - `shaky` 中断（ちゅうだん） — reset reading from tutor slip `shūdan` (`集団`, 2026-12-26)
 - `new` 核分裂（かくぶんれつ） — recalled/pronounced accurately (2026-12-24)
-- `new` Hamaoka news vocab — 原子力規制委員会 / 安全審査 / 耐震設計 / 改竄 (2026-12-26)
+- `new` Hamaoka news vocab — 原子力規制委員会 / 安全審査 / 耐震設計 / 改竄 / 冷却系（・冷蔵庫） / 基準地震動 (2026-12-26)
 - `new` 原発 (げんぱつ)
 - `new` 線量計 / 調べる / 危険 / どのくらい
 - `new` 核 vs 原子 vs 原子力

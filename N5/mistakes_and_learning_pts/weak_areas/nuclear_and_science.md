@@ -113,6 +113,9 @@ Anchor excerpt:
 | 安全審査 | あんぜんしんさ | safety review / inspection | `new` |
 | 耐震設計 | たいしんせっけい | seismic design | `new` — candidate for expansion |
 | 改竄 | かいざん | falsification / tampering | `new` |
+| 冷却系 | れいきゃくけい | cooling system (reactor) | `new` — paired with `冷蔵庫` via shared kanji `冷` |
+| 冷蔵庫 | れいぞうこ | refrigerator | `new` — everyday cognate for `冷` (cold/cooling) |
+| 基準地震動 | きじゅんじしんどう | standard seismic ground motion | `new` — from Hamaoka article |
 
 ## Cultural
 
