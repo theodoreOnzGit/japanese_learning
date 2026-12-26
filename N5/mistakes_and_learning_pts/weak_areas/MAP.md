@@ -168,7 +168,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `new` 〜てください — polite request (て-form + ください)
 - `new` 〜んですけど — deferred; harder than plain たい, hold off introducing
 - `shaky` て-form conjugation rules — 2026-12-23: `待って`/`書いて`/`読んで` ✓; confirm `す→して` and `帰って`
-- `shaky` 〜ています (present progressive) — 2026-12-23 trailing `か` slip (`ギターを弾いていますか？` for statement)
+- `shaky` 〜ています / 〜ていました (ongoing/resultative state) — 2026-12-23 trailing `か`; 2026-12-26 `中断しました` vs `中断していました` (brief `shite shimashita` slip)
 - `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
 - `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
 - `shaky` ない-form (plain negative) — 3/4 on 2026-12-17 (買わない/行かない/食べない ✓; missed 飲みます→飲みない); needs cold mixed + irregulars
@@ -184,7 +184,9 @@ The user's own subject; source of the Fukushima deck.
 - `shaky` 放射線 vs 核エネルギー — quiz miss, substituted one for the other
 - `shaky` 科学者 — garbled as くがくがくしゃ (2026-07-25); drilled cleanly 2026-12-24
 - `shaky` 原子力科学者（げんしりょくかがくしゃ） — needed prompt, drilled via chunking (2026-12-24)
+- `shaky` 中断（ちゅうだん） — reset reading from tutor slip `shūdan` (`集団`, 2026-12-26)
 - `new` 核分裂（かくぶんれつ） — recalled/pronounced accurately (2026-12-24)
+- `new` Hamaoka news vocab — 原子力規制委員会 / 安全審査 / 耐震設計 / 改竄 (2026-12-26)
 - `new` 原発 (げんぱつ)
 - `new` 線量計 / 調べる / 危険 / どのくらい
 - `new` 核 vs 原子 vs 原子力
@@ -211,6 +213,7 @@ Cross-cutting: homophones, multi-reading kanji, pronunciation.
 - `new` Pitch accent — untestable by transcript-only voice tools per ChatGPT's own admission (2026-08-07); treat feedback as rhythm/mora-timing, not verified pitch
 - `shaky` 飲みます vs 読みます — read コーヒーを飲みます as よみます (2026-12-15)
 - `shaky` 原子（げんし） vs 電子（でんし） — slipped to `tenshi` during rapid drilling (2026-12-24)
+- `shaky` 中断（ちゅうだん） vs 集団（しゅうだん） — tutor modeled `shūdan` slip; reset to `ちゅうだん` (2026-12-26)
 
 ### [class_raw_notes.md](class_raw_notes.md)
 The user's unedited class jottings, kept verbatim as source of truth, with

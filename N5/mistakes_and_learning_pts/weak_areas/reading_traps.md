@@ -82,6 +82,9 @@ translating it as "drink coffee."
 - **Pronunciation watch (2026-12-24):** `原子` (`げんし`, atom) briefly
   slipped to `tenshi` during rapid drilling; keep distinct from `電子`
   (`でんし`, electron). See `nuclear_and_science.md`.
+- **Pronunciation reset (2026-12-26):** `中断` (`ちゅうだん`, suspension)
+  was accidentally modeled by the tutor as `shūdan` (`集団`, group). Anchor
+  **`ちゅうだん`** (`chūdan`). See `nuclear_and_science.md`.
 
 ### Long-vowel spelling: おお vs おう
 

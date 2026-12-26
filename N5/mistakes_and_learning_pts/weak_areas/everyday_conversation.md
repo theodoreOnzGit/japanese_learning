@@ -326,6 +326,9 @@ Logged 2026-12-24. `簡単な会話` ("simple conversation") introduced on reque
 - **Classroom Japanese used cleanly (2026-12-24):** `もう一度お願いします`,
   `フリガナお願いします`, `そうですか`, `今休みましょう` / `今、休みます`,
   `お疲れ様でした`, `また`.
+- **2026-12-26 upgrades:** `今は休みましょう` (added `は` after `今`),
+  `また来週`, `うん、そうですか`. Also redirected English replies back to
+  Japanese — default to Japanese text immediately on news/media requests.
 - **Tutor note (2026-12-24):** Learner relies on context to follow full
   Japanese replies — keep feedback slightly simpler or pair unfamiliar phrases
   with brief furigana/glosses.

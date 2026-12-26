@@ -462,11 +462,19 @@ From the Fukushima flight slide 2026-08-01.
 - **Next drill needed:** Quick warm-up on `す → して` (`話す`, `貸す`, `出す`,
   `消す`) and `帰る → 帰って`.
 
-#### 〜ています (present progressive) — `shaky`
+#### 〜ています / 〜ていました (ongoing & resultative state) — `shaky`
 
 - **2026-12-23 miss (trailing `か`):** Produced `ギターを弾いていますか？` when
   making a statement ("I am playing guitar"). Adding `か` turns it into a
   question; drop `か` → **`ギターを弾いています`**.
+- **2026-12-26 evidence (past aspect: `〜しました` vs `〜ていました`):**
+  - Drilled `中断しました` ("suspended" — completed event) vs
+    `中断していました` ("was/remained suspended" — ongoing past state).
+  - Grasped the nuance and confirmed the `います` / `いました` pairing.
+  - Note: a non-standard intermediate form (`shite shimashita`) briefly came up
+    before correcting to `〜していました`.
+  - **Next drill needed:** Apply to 1–2 everyday verbs (`勉強しました` vs
+    `勉強していました`, `練習する`, `審査する`).
 
 #### 〜てはいけません (prohibition: "must not do") — `shaky`
 

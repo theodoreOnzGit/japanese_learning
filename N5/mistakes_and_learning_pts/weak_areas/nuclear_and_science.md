@@ -101,6 +101,19 @@ non-standard.
   AI = エーアイ. See `presenting_and_formal.md`.
 - **Decimals use てん:** 0.11 → れい てん いち いち. See `numbers_time_dates.md`.
 
+#### 中断（ちゅうだん） & Hamaoka news excerpt vocab (2026-12-26) — `new` / `shaky`
+
+Anchor excerpt:
+> 原子力規制委員会は、中部電力浜岡原発の安全審査を中断しました。これは、耐震設計のデータに改竄が見つかったためです。
+
+| Term | Reading | Meaning | Status / Note |
+|---|---|---|---|
+| 中断（する） | **ちゅうだん** | suspension / to suspend | `shaky` — tutor accidentally modeled `shūdan` (`集団` = group); reset reading to **`ちゅうだん`** |
+| 原子力規制委員会 | げんしりょくきせいいいんかい | Nuclear Regulation Authority | `new` — builds on `原子力` |
+| 安全審査 | あんぜんしんさ | safety review / inspection | `new` |
+| 耐震設計 | たいしんせっけい | seismic design | `new` — candidate for expansion |
+| 改竄 | かいざん | falsification / tampering | `new` |
+
 ## Cultural
 
 ### Talking about Fukushima — `new`

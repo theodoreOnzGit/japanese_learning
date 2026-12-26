@@ -23,7 +23,7 @@ Dependency-ordered tracker for remaining JLPT N5 grammar items.
 | 1. Foundations | `た`-form | Plain past (`飲んだ`, `食べた`) | Verb groups / `て`-form | Untouched |
 | 2. `て`-Form Core | `て`-form conjugation rules | `って`/`んで`/`いて`/`いで`/`して` | Verb groups | Shaky (2026-12-23: `待って`/`書いて`/`読んで` ✓; confirm `す→して`, `帰って`) |
 | 2. `て`-Form Core | `〜てください` | Polite request ("please do") | `て`-form | Logged `new`, undrilled |
-| 2. `て`-Form Core | `〜ています` | Ongoing action & resultant state | `て`-form | Shaky (2026-12-23: trailing `か` slip on `ギターを弾いていますか？`) |
+| 2. `て`-Form Core | `〜ています` | Ongoing action & resultant state | `て`-form | Shaky (2026-12-26: `〜しました` vs `〜ていました` understood, brief `shite shimashita` slip; 12-23 trailing `か`) |
 | 2. `て`-Form Core | `〜てもいいですか` | Asking permission ("may I?") | `て`-form | Logged `new`, undrilled |
 | 2. `て`-Form Core | `〜てはいけません` | Prohibition ("must not") | `て`-form | Shaky (2026-12-15: dropped `は`, `行きます` slip) |
 | 2. `て`-Form Core | `〜て、〜` / `〜てから` | Action chaining / "after doing X" | `て`-form | Shaky / progressing (2026-12-23: 8/8 listening, chained `〜て、〜ました`; `で`/`を` & dropped `駅へ`) |
