@@ -272,6 +272,20 @@ category), asking for clarification when needed (何ですか／もう一度お�
 grammar patterns from exposure (続けます→続けてください, て-form chaining in
 directions) before being told the rule explicitly.
 
+**Roleplay handover summary (2026-12-26, NUS Japanese Level 2 pacing):**
+- **Scenarios covered:** `喫茶店`, `コンビニ`, `うどん屋`, `そば屋`, breakfast,
+  casual dining/park, hotel check-in, train travel, street directions, clothing
+  descriptions (`〜ています`).
+- **Priority split:** **High** — particle accuracy (`は`/`で`/`が`/`に`/`を`,
+  `乗る`/`降りる`), spoken retrieval speed, `て`-form/`〜ています` descriptions.
+  **Medium** — counters (`人`/`本`/`つ`/`個`/`匹`) & adj conjugations,
+  `着る`/`履く` & nuance (`しか〜ない`, `だけ`, `あまり〜ない`, `から`,
+  `じゃありません` vs `じゃないです`).
+- **Session guidelines:** Stay in character in Japanese; prefer repetition
+  over lecturing mid-turn; prioritize speed & particle accuracy over big new
+  vocab batches. Next drills: 5-min particle/counter warm-up, timed checkout
+  speed runs, `着る`/`履く` + `〜ています` descriptions.
+
 **On pitch-accent claims from voice-mode tools:** treat as rhythm/mora-timing
 feedback, not verified acoustic pitch analysis — ChatGPT itself says it
 can't reliably diagnose pitch contours from a text session. See

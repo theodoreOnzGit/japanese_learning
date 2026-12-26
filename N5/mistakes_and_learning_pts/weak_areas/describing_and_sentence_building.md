@@ -202,6 +202,10 @@ From class 2026-07-18. です (polite copula) has a four-form grid:
 This trap recurs everywhere: 同じでした (noun/な-adj ✓), 危険じゃなかった (な-adj
 ✓), 多かった/少なかった (い-adj ✓).
 
+- **Polite consistency (2026-12-26 roleplay):** Watch mixing `じゃありません`
+  and `じゃないです` in spontaneous speech — keep one register consistent
+  within a turn.
+
 #### ます-form conjugation grid — `shaky`
 
 From class 2026-07-18. Same past/negative axes as です→でした:

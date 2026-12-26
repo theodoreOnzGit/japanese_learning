@@ -25,6 +25,10 @@ Hook: はきます = things you **step into / pull up**; 着ます = things you 
 **Edge case:** a dress (ワンピース) takes 着ます despite covering the legs — it
 goes on over the head, so it's an upper-body action.
 
+- **2026-12-26 roleplay note:** Still `shaky` under spontaneous speech when
+  describing ongoing clothing states (`着る`/`履く` + `〜ています`, e.g. people
+  at a café or station).
+
 #### The rest of the set — `shaky`
 
 | Verb | Used for |
