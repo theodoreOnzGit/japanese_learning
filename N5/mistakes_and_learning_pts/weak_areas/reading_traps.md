@@ -85,6 +85,9 @@ translating it as "drink coffee."
 - **Pronunciation reset (2026-12-26):** `中断` (`ちゅうだん`, suspension)
   was accidentally modeled by the tutor as `shūdan` (`集団`, group). Anchor
   **`ちゅうだん`** (`chūdan`). See `nuclear_and_science.md`.
+- **Speaking-pressure mix-up (2026-12-31):** `買って` (`かって`, buy) vs
+  `書いて` (`かいて`, write) vs `帰って` (`かえって`, return home) — self-corrected
+  `買って` vs `書いて` during a 6-step `て`-form chain.
 
 ### Long-vowel spelling: おお vs おう
 

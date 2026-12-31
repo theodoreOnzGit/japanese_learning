@@ -463,8 +463,13 @@ From the Fukushima flight slide 2026-08-01.
 - **2026-12-23 evidence:** Nailed `待ちます → 待って` (linked to `ちょっと待って`)
   and `書きます → 書いて`; self-corrected `読み → 読んで` mid-sentence without a
   prompt. Keep `shaky` pending another clean `す → して` & `帰って` round.
-- **Next drill needed:** Quick warm-up on `す → して` (`話す`, `貸す`, `出す`,
-  `消す`) and `帰る → 帰って`.
+- **2026-12-31 evidence:** During a 6-step sequential chain, slipped
+  `読む → 読みて` (instead of `読んで`, `む・ぶ・ぬ → んで`) and mixed up
+  `買って` / `帰って` / `書いて` under speaking pressure (self-corrected
+  `買って` vs `書いて`).
+- **Next drill needed:** Quick-fire contrast of `-む/-ぶ/-ぬ` (`〜んで`),
+  `-う/-つ/-る` (`〜って`), `-く` (`〜いて`), plus `す → して` (`話す`, `貸す`,
+  `出す`, `消す`).
 
 #### 〜ています / 〜ていました (ongoing & resultative state) — `shaky`
 
@@ -577,6 +582,17 @@ mid-sentence. Two quick fixes:
   instead of `カフェでお茶を飲みました` (`で` marks where an action happens).
 - **First location dropped:** In `駅へ行って、電車に乗りました`, caught `行って`
   and the second half but dropped `駅へ`.
+
+**て-form sequential chaining (2026-12-31):**
+- Navigated a 6-step chain without losing the storyline:
+  `図書館に行って、本を読んで、店に行って、うなぎ丼を買って、うちに帰って、食べます`.
+- Applied natural object omission (`うなぎ丼を買って、食べます`) and accurately
+  deduced that only the final verb controls tense/politeness.
+- Watch-out: occasional mid-chain reset with `そして` + conjugated
+  `〜ます`/`〜ました` when the sequence gets long.
+- Vocab touched: `うなぎ丼`, `つなげる` (to connect/link), `図書館`, `店`, `うち`.
+- Next drill: keep the same `て`-form chain and switch only the final verb
+  (`〜ます` / `〜ました` / `〜ません`).
 
 #### 〜てください — polite request — `new`
 

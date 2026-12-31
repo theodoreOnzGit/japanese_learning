@@ -167,7 +167,7 @@ Conjugation grids, adjectives, connectors, positions.
 - `new` まず — "first (of all)"; not まずい
 - `new` 〜てください — polite request (て-form + ください)
 - `new` 〜んですけど — deferred; harder than plain たい, hold off introducing
-- `shaky` て-form conjugation rules — 2026-12-23: `待って`/`書いて`/`読んで` ✓; confirm `す→して` and `帰って`
+- `shaky` て-form conjugation rules — 2026-12-31: 6-step chain ✓, slipped `読みて`→`読んで` & `買って`/`帰って`/`書いて` under speed
 - `shaky` 〜ています / 〜ていました (ongoing/resultative state) — 2026-12-23 trailing `か`; 2026-12-26 `中断しました` vs `中断していました` (brief `shite shimashita` slip)
 - `shaky` 〜てはいけません (prohibition) — dropped は and slipped 行きます→いけません on 写真を撮ってはいけません (2026-12-15)
 - `new` 〜ましょう ("let's...") — spontaneous 続けましょう / 休みましょう (2026-12-15); 〜ましょうか untested
@@ -214,6 +214,7 @@ Cross-cutting: homophones, multi-reading kanji, pronunciation.
 - `shaky` 飲みます vs 読みます — read コーヒーを飲みます as よみます (2026-12-15)
 - `shaky` 原子（げんし） vs 電子（でんし） — slipped to `tenshi` during rapid drilling (2026-12-24)
 - `shaky` 中断（ちゅうだん） vs 集団（しゅうだん） — tutor modeled `shūdan` slip; reset to `ちゅうだん` (2026-12-26)
+- `shaky` 買って / 書いて / 帰って — mix-up under speaking pressure (2026-12-31)
 
 ### [class_raw_notes.md](class_raw_notes.md)
 The user's unedited class jottings, kept verbatim as source of truth, with
